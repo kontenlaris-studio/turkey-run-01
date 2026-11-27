@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280, initial-scale=1">
+<title>GOBBLE RUN! — The Great Turkey Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1d130b; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif; }
+  #frame { position: relative; width: 1280px; height: 720px; box-shadow: 0 18px 60px rgba(0,0,0,.55);
+           border-radius: 10px; overflow: hidden; background: #f7c873; }
+  canvas { display: block; width: 1280px; height: 720px; }
+  #hint { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center;
+          color: rgba(255,244,220,.85); font-size: 14px; letter-spacing: .04em;
+          text-shadow: 0 1px 3px rgba(60,30,0,.6); pointer-events: none; }
+</style>
+</head>
+<body>
+  <div id="frame">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="hint">SPACE / &uarr; jump &nbsp;&middot;&nbsp; &darr; duck &nbsp;&middot;&nbsp; &larr;&rarr; shuffle &nbsp;&middot;&nbsp; grab corn, dodge the cook&rsquo;s knives, reach the Wild Woods!</div>
+  </div>
+  <script src="src/config.js"></script>
+  <script src="src/random.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/world.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/shots.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
