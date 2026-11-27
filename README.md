@@ -1,3 +1,14 @@
+<div align="center">
+
+<img src="assets/logo.png?v=1" width="280">
+
+**GOBBLE RUN! — a turkey escape runner: outrun the farmer's net, duck the cook's carving knives, reach the Wild Woods.**
+
+[![language](https://img.shields.io/badge/language-HTML-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](https://github.com/kontenlaris-studio/turkey-run-01)
+[![By Kontenlaris Studio](https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](https://github.com/kontenlaris-studio)
+
+</div>
+
 # GOBBLE RUN! — The Great Turkey Escape
 
 [![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
